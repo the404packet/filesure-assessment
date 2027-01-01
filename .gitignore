@@ -32,3 +32,6 @@ venv/
 *.sqlite
 *.sqlite3
 backend/database/company.db
+
+.vercel/
+backend/.env
