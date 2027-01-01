@@ -1,15 +1,19 @@
-
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
-  "backend": {
-    "functions": {
-      "app.py": {
-        "includeFiles": "{data/**,templates/**,static/**}"
+    "frontend": {
+      "root": "."
+    },
+    "backend": {
+      "root": "backend/",
+      "entrypoint": "app:app",
+      "functions": {
+        "app.py": {
+          "includeFiles": "{data/**,templates/**,static/**}"
+        }
       }
     }
-  }
-},
+  },
   "rewrites": [
     {
       "source": "/api/(.*)",
